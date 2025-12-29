@@ -1,0 +1,127 @@
+/* @import url("https://fonts.googlepis.com/css2?family=jost:wght@300"); */
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 12.5;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.main_content{
+    width: 100vw;
+    height: 100vh;
+    background-color: aliceblue;
+display: grid;
+place-items: center;
+}
+
+.music_content{
+    width: 25rem;
+    height: 45rem;
+    background-color: aliceblue;
+    border-radius: 2rem;
+box-shadow: 0 1.2rem 3rem 0.5rem rgba(0,0,0,0.2);
+padding: 3 rem;
+text-align: center;
+}
+
+.music_content #title {
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+    word-spacing: 0.5rem;
+    color: #171717;
+    font-size: 2.5rem;
+    font-weight: 500;
+    text-shadow: 0 0.3rem 0.5rem rgba(0,0,0,0.3);
+}
+
+.music_content #artist {
+    text-transform: capitalize;
+    letter-spacing: 0.1rem;
+    color: #786767;
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 4rem;
+   
+}
+
+.img-content{
+width: 25rem;
+height: 25rem;
+margin: auto;
+}
+
+img
+{
+    width: 55%;
+    height: 40%;
+    border-radius: 80%;
+    object-fit: cover;
+    box-shadow:  0 1.2rem 3rem 0.5 rem rgba(0,0,0,0.4);
+    justify-content: center;
+}
+
+.music_controls
+{
+width: 20rem;
+display: flex;
+justify-content: space-between ;
+margin: auto;
+margin-top: 5rem;
+align-items: center;
+}
+
+
+.music_controls .fas{
+    color: #111111;
+    font-size: 2rem;
+    filter: drop-shadow(0 1.2rem 3rem 0.5rem rgba(0,0,0,0.4));
+
+}
+
+.music_controls .main_button
+{
+width: 5rem;
+height: 5rem;
+display: flex;
+border-radius: 50%;
+background-color: #cccaca;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 1.4rem;
+
+}
+
+.music_controls .fas:hover
+{
+    color: grey;
+
+}
+
+.music_controls .fa-play:hover
+{
+    color: black;
+    background-color: aliceblue;
+    box-shadow: 0 1rem 772 rem 0.2rem rgba(0,0,0,0.4);
+    
+}
+
+
+
+@keyframes rotate
+{
+    from{ 
+        transform: rotate(0deg); 
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+.anime{
+    animation: rotate 25s linear infinite;
+}

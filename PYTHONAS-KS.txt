@@ -1,0 +1,241 @@
+
+1)
+
+a=int(input("enter how many name you are enterd"))
+for i in range(1,a):
+  b=str(input("enter your name:---"))
+  print("hello ",b,"wlcome to python programming")
+
+OUTPUT:---
+enter how many name you are enterd5
+enter your name:---NIYA
+hello  NIYA wlcome to python programming
+enter your name:---SIYA
+hello  SIYA wlcome to python programming
+enter your name:---RIYA
+hello  RIYA wlcome to python programming
+enter your name:---DIYA
+hello  DIYA wlcome to python programming
+PS C:\Users\HP\OneDrive\Desktop\classroom\sem-4\python>
+
+2)
+def sum(a,b):
+     return a+b
+
+print(sum(2,3))
+print(sum(12,13))
+print(sum(200000000,345154521))
+print(sum(12.654855452,216.4522365522))
+
+OUTPUT:----------
+
+5
+25
+545154521
+229.10709200419998
+
+3)
+
+def discount(price):
+     op=price
+     price=price/10
+     price=op-price
+     print(price)
+
+print(discount(12000))
+
+
+OUTPUT:-------
+10800.0
+
+def fact(n):
+     if(n==1):
+          return 1
+     else:
+          return n*fact(n-1)
+
+print("factorial of 5 =",fact(5))
+print("factorial of 6 =",fact(6))
+print("factorial of 7 =",fact(7))
+OUTPUT
+
+factorial of 5 = 120
+factorial of 6 = 720
+factorial of 7 = 5040
+
+5)
+b=lambda x,y:(x+y,x-y,x*y)
+print(b(3,5))
+OUTPUT
+(8, -2, 15)
+
+6)
+ Def outer():
+     x=10
+     print("function call inner x=",x)
+# inner()
+     def inner():
+               nonlocal x
+               x=x**2
+               print("inner x=",x)
+     inner()
+     print("outer x in inner function",x)
+
+outer()
+
+OUTPUT
+function call inner x= 10
+inner x= 100
+outer x in inner function 100
+
+7)
+import math
+
+print("sqrt fun",math.sqrt(16))
+print("floor func",math.floor(1.324))
+print("ceil func",math.ceil(3.4632))
+
+OUTPUT
+sqrt fun 4.0
+floor func 1
+ceil func 4
+
+8)
+
+import math
+a=int(input("enter the no"))
+print(math.factorial(a))
+
+OUTPUT
+enter the no5
+120
+enter the no6
+720
+enter the no7
+5040
+enter the no12
+479001600
+
+9)
+
+from random import random
+import random
+list=["apple","banana","cherry","date","fig","grape"]
+# r=random.choice(list)
+print(random.choice(list))
+
+OUTPUT
+Apple
+
+10)
+from random import random
+import random
+
+#for i in range (1,50):
+#print("lottery no is",random.randint(1,50))
+list1=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50]
+# for i in range(1,50):
+#       list3=i
+print(random.sample(list1,6))
+#print(random.sample(list3,6))  
+
+OUTPUT
+
+[38, 11, 1, 30, 19, 16]
+
+11)
+
+d1=random.randint(1,7)
+d2=random.randint(1,7)
+print("rolling the dice",d1)
+print("rolling the dice",d2)
+print("sum of both dice is",d1+d2)
+
+OUTPUT
+rolling the dice 1
+rolling the dice 7
+sum of both dice is 8
+
+12)
+
+import datetime
+x = datetime.datetime.now()
+print(x)
+
+print month name
+import datetime
+x = datetime.datetime(2018, 6, 1)
+print(x)
+print("print month name full version")
+print(x.strftime("%B")) 
+# print month name full version
+print("weekday full version")
+print(x.strftime("%A"))
+# weekday full version
+print("weekday short version")
+print(x.strftime("%a"))
+# weekday short version
+print("weekday as per a num 0-6 ,o as a sunday")
+print(x.strftime("%w"))
+# weekday as per a num 0-6 ,o as a sunday
+print("day of month 01-31")
+print(x.strftime("%d"))
+# day of month 01-31
+print("month name short versio")
+print(x.strftime("%b"))
+# month name short version
+print("year fullversion")
+print(x.strftime("%Y"))
+# year fullversion
+print("year  short version")
+print(x.strftime("%y"))
+# year short version
+print("month as a number 0-12")
+print(x.strftime("%m"))
+# month as a number 0-12
+
+
+
+OUTPUT:
+2025-01-29 11:13:09.819356
+2018-06-01 00:00:00
+print month name full version
+June
+weekday full version
+Friday
+weekday short version
+Fri
+weekday as per a num 0-6 ,o as a sunday
+5
+day of month 01-31
+01
+month name short versio
+Jun
+year fullversion
+2018
+year  short version
+18
+month as a number 0-12
+06
+
+13)
+num=[24,48,55,41,62,2]
+result = filter(lambda x:x%2==0, num)
+print(list(result))
+
+OUTPUT:
+[24, 48, 62, 2]
+
+14)
+
+
+temp=[0,55,554,22,42,64,245,20]
+fer=list(map(lambda x:((9/5)*x+32),temp))
+print(fer)
+
+
+OUTPUT:
+
+[32.0, 131.0, 1029.2, 71.6, 107.60000000000001, 147.2, 473.0, 68.0]
+
+

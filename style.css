@@ -1,0 +1,281 @@
+/*body{
+    background-color:rgb(245,155,142);
+}
+h1{
+    color: #ff0000;
+    background-color: palevioletred;
+}
+p
+{
+    color:rgb(155,67,98);
+    background-color:greenyellow;
+}
+button
+{
+    background-color:rgb(122,122,42);
+
+}*/
+*
+/* {
+    color:pink;
+    background-color: black;
+}
+#h10{
+    color:green;
+
+}
+#h20{
+    color:chocolate;
+
+}
+.myclass{
+    color:yellowgreen;
+
+} */
+/* h1{
+    text-transform: capitalize;
+    text-align:center;
+    font-family:'Times New Roman';
+}
+#outer
+{
+    font-size: 25px;
+}
+#inner
+{
+    font-size:10px;
+} */
+/* */
+/* div{
+    height:100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50px;
+} */
+/* *
+{
+    padding: 0;
+    margin: 0;
+    color:white;
+}
+#navbar
+{
+background-color: black;
+height : 60px;
+
+}
+button{
+    background-color: orange;
+}
+#logo
+{
+    color:orange;
+    font-size: 25px;
+}
+a
+{
+    margin-right: 200px;
+    text-decoration: none;
+}
+/* div{
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    padding: 20px;
+    display: inline-block;
+    background-color: rgba(255,0,0,0.75);
+} */
+/* .contentbox
+{
+    height: 100px;
+    width: 100px;
+    border: 3px solid black;
+    display: inline-block;
+}
+
+#content
+{
+    height: 725px;;
+}
+
+footer
+{
+    background-color: black;
+    color:white;
+    text-align:center;
+} */ 
+/* #box1
+{
+    height: 200px;
+    width: 200px;
+    background-color: aquamarine;
+    font-size: 25px;
+}
+#box2
+{
+    height: 50px;
+    /* width: 50px; */
+    /* width: 30%;
+    background-color: blueviolet;
+    margin-right: 10%;
+    font-size: 2em;
+    /* 2 times of parent's font size */
+    /* width: 4rem;
+    height: 100vw;
+
+}  */
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    display: inline-block;
+    border: 2px solid black;
+} */
+/* #box1
+{
+    position: static;
+
+}
+
+#box2
+{
+    position: relative;
+    top:-20px;
+    bottom:56px;
+    right:90px;
+    z-index: -2;
+}
+
+#box3
+{
+    position: absolute;
+    bottom:450px;
+}
+
+#box4
+{
+
+    top:0px;
+    left:0px;
+} */
+/* #box1
+{
+    background-image: url("girl1.jpg");
+    background-size: cover;
+   
+} */
+/* project 5div{
+    height: 200px;
+    width: 150px;
+    background-color: pink;
+    background-image: url(girl1.jpg);
+    background-size: cover;
+    color:white;
+ border-radius: 10px;
+ /* position:fixed; */
+ /* right:0px;
+ bottom:0px;  
+} */ 
+/* body{
+    text-align: center;
+}
+#container
+{
+    border: 2px solid black;
+    height: 300px;
+    width: 500px;
+    display: flex;
+    flex-direction: row;/* coloumn*/
+    /* justify-content: space-around; */
+    /* flex-wrap: wrap;
+    align-items: flex-start; */
+    /* align-content: flex-end; */
+/* #box1
+{
+ background-color:turquoise;
+ border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    flex-wrap: wrap;
+}
+#box2
+{
+ background-color: pink;
+ border: 2px solid black;
+    height: 200px;
+    width: 100px;
+    display: inline-block;
+align-self: flex-end;
+}
+#box3
+{
+ background-color: rgb(120, 170, 120);
+ border: 2px solid black;
+    height: 80px;
+    width: 100px;
+    display: inline-block;
+}
+#box4
+{
+ background-color: rgb(233, 24, 24);
+ border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+}
+#box5
+{
+ background-color: rgb(122, 52, 188);
+ border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    /* flex-shrink: 2; */
+    /* flex-grow: 1;
+ } */
+div{
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+
+}
+/* @media(min-width : 600px)
+{
+div{
+    background-color: red;
+}
+}
+@media(max-width : 600px)
+{
+div{
+    background-color: green;
+}
+}
+@media(min-width: 200px)  and  (max-width: 300px)
+{
+div{
+    background-color: blue;
+}
+} */
+@media (max-width : 300px){
+    div {
+        background-color: green;
+    }
+}
+@media (min-width : 300px) and (max-width : 400px){
+    div {
+        background-color: pink;
+    }
+}
+
+@media (min-width : 400px) and (max-width : 600px){
+    div {
+        background-color: red;
+    }
+}
+@media (min-width : 600px){
+    div {
+        background-color: blue;
+    }
+}

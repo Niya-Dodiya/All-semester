@@ -1,0 +1,106 @@
+<html xmlns="http://www.faivorate.org/1999/xhtml"></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" integrity="sha512-PgQMlq+nqFLV4ylk1gwUOgm6CtIIXkKwaIHp/PAIWHzig/lKZSEGKEysh0TCVbHJXCLN7WetD8TFecIky75ZfQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="music.css">
+</head>
+<body style="background-color: black;">
+    <div class="main_content">
+        <div class="music_content">
+            <h2 id="title">Tum Prem Ho Tum Preet ho</h2>
+            <h3 id="artist">Mohit Lawani</h3>
+            <div class="img_content">
+            <img src="image\music1.jpg" alt="rotate player" class="anime">
+        </div>
+          
+                <audio src="music\Tum Prem Ho Tum Preet Ho-(PagalWorld).mp3"></audio>
+
+                <div class="music_controls">
+                <i class="fas fa-backward" id="prev" title="previous"></i>
+                <i class="fas fa-play main_button" id="play" title="play"></i>
+                <i class="fas fa-forward" id="next" title="next"></i>  
+            </div>
+           
+        </div>
+    </div>
+    <script>
+        const music = document.querySelector("audio");
+        const img = document.querySelector("img");
+         const play = document.getElementById("play");
+         const title = document.getElementById("title");
+         const artist = document.getElementById("artist");
+         const prev = document.getElementById("prev");
+         const next = document.getElementById("next");
+
+         const songs =[
+            {
+name:"music1.jpg",
+title:"tum prem ho tum preet ho",
+artist:"mohit lawani",
+         },
+         {
+name:"music1.jpg",
+title:"samay samjayega",
+artist:"mohit lawani",
+         },
+         {
+name:"adipurush.png",
+title:"128-ram siya ram",
+artist:"sachet-parampara",
+         },
+         ];
+    //for play
+         let playing = false;
+       const playmusic = () => {
+            playing = true;
+            music.play();
+play.classList.replace('fa-play',"fa-pause")
+img.classList.add("anime");
+};
+
+// for puse functanality
+ const pausemusic = () =>{
+            playing = false;
+            music.pause();
+play.classList.remove('fa-pause',"fa-play")
+// img.classList.add("anime");
+};
+play.addEventListener('click' , () => {
+   if(playing){
+        pausemusic();
+    }else{
+       playmusic();
+    }
+//playing ? pausemusic() :  playmusic();
+});
+
+// const loadsong = (songs) => {
+// title.textContent = songs.title;
+// artist.textContent = songs.artist;
+// music.src ="music/"+songs.name +".mp3";
+// img src = "images/"+songs.name + ".jpg,png";
+// };
+
+// //loadsong(songs[2]);
+
+// songindex = 0;
+// const nextsong = ()  => {
+//     songindex = (songindex + 1) % songs.length;
+// loadsong(songs[songindex]);
+// }
+
+// const prevsong = ()  => {
+//     songindex = (songindex - 1  songs.length) % songs.length;
+// loadsong(songs[songindex]);
+// }
+// next.addEventListener('click', nextsong);
+// prev.addEventListener('click', prevsong);
+
+</script>
+</body>
+</html>
+
